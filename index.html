@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Shifan | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+            </li>
+        </ul>
+        <button class="menu-btn" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+                <button class="theme-toggle" id="themeToggleMobile">
+                    <i class="fas fa-moon" id="theme-icon-mobile"></i>
+                    <span id="theme-text">Dark Mode</span>
+                </button>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="profile.jpg" alt="Mohamed Shifan" id="heroImg">
+            </div>
+            <h1>HELLO! I'M <span>Mohamed Shifan</span></h1>
+            <p class="tagline">Full Stack Developer | UI/UX Designer | Problem Solver | Cyber Security</p>
+            
+            <p class="intro-text">
+                I'm a disciplined and detail-oriented Diploma in Computer Science student with a strong foundation in software development and web technologies. I have completed professional training in Cyber Security. I'm committed to continuous learning and aim to contribute effectively to technology-driven environments by delivering reliable, scalable, and well-structured solutions.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="profile.jpg" alt="Profile Picture" id="aboutImg">
+            </div>
+            <div class="about-text">
+                <h3>Hello! I'm Mohamed Shifan</h3>
+                <p>
+                    I'm a Computer Science student at Acharya Polytechnic. 
+                    I have a passion for technology and have completed courses in Cyber Security, Python, and Java. 
+                    My skill set includes Python, Java, HTML, CSS, and DBMS. I'm always eager to learn and grow in 
+                    the field of computer science and look forward to applying my knowledge to real-world projects.
+                </p>
+                <p>
+                    When I'm not coding, you can find me exploring new technologies, 
+                    contributing to open-source projects, or enjoying a good cup of coffee 
+                    while reading tech blogs.
+                </p>
+                <a href="https://drive.google.com/file/d/1HphD-xd340FjQpOna7gBmEWD5UvsNsSp/view?usp=sharing" target="_blank" class="btn">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="education-container">
+            <div class="education-card">
+                <h3>Diploma Computer Science</h3>
+                <h4>Acharya Polytechnic</h4>
+                <p class="year"><i class="fas fa-calendar-alt"></i> 2023 - 2026</p>
+                <p>Specialized in Software Engineering and Web Development. GPA: 9.1/10 (First 4 semesters). Coursework: Data Analytics, Computer Network, Operating System, Database Management System, Project Management System, Data Structures And Algorithms. Participated in various hackathons and coding competitions.</p>
+            </div>
+            <div class="education-card">
+                <h3>Higher Secondary Education</h3>
+                <h4>Bukhariya Matriculation Higher Secondary School, Tamil Nadu</h4>
+                <p class="year"><i class="fas fa-calendar-alt"></i> 2020 - 2021</p>
+                <p>Completed with distinction in Mathematics and Computer Science. Active member of the school's tech club.</p>
+            </div>
+            <div class="education-card">
+                <h3>Online Certifications</h3>
+                <h4>Various Platforms</h4>
+                <p class="year"><i class="fas fa-calendar-alt"></i> 2023 - Present</p>
+                <p>Completed certifications in Full Stack Development, Cloud Computing, UI/UX Design, Gen AI Powered Data Analytics And DBMS from platforms like Coursera, Udemy, and Forage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">React.js</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Tailwind CSS</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-server"></i> Backend Development</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Node.js</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Python</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">MongoDB</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">MySQL</span>
+                        <span>78%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="78"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Git & GitHub</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Figma</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">VS Code</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Docker</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Cyber Security Dashboard</h3>
+                    <p>A comprehensive security monitoring dashboard that tracks network vulnerabilities, threat detection, and real-time security alerts with interactive visualizations.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>React</span>
+                        <span>MongoDB</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/SHIFAN765" target="_blank">
+                            <i class="fab fa-github"></i> Code
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Python Development</h3>
+                    <p>Developed and executed multiple Python programs, including data manipulation, file handling, and automation scripts, demonstrating problem-solving and algorithmic skills.</p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/SHIFAN765" target="_blank">
+                            <i class="fab fa-github"></i> Code
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <div class="project-content">
+                    <h3>SQL And Database Management</h3>
+                    <p>A collaborative task management application with real-time updates, team collaboration, and progress tracking. Designed and executed SQL queries for data retrieval, updates, and database management in academic projects.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>HTML/CSS</span>
+                        <span>Firebase</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/SHIFAN765" target="_blank">
+                            <i class="fab fa-github"></i> Code
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+            <div class="contact-card github">
+                <i class="fab fa-github"></i>
+                <h3>GitHub</h3>
+                <p>Check out my repositories</p>
+                <a href="https://github.com/SHIFAN765" target="_blank">
+                    <i class="fab fa-github"></i> View Profile
+                </a>
+            </div>
+            <div class="contact-card whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <h3>WhatsApp</h3>
+                <p>Chat with me directly</p>
+                <a href="https://wa.me/917812842800" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Message Me
+                </a>
+            </div>
+            <div class="contact-card phone">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Phone</h3>
+                <p>Direct via communication</p>
+                <a href="tel:+917812842800">
+                    <i class="fas fa-phone"></i> Call Me
+                </a>
+            </div>
+            <div class="contact-card email">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>Official communication</p>
+                <a href="mailto:shifanmohamed570@gmail.com">
+                    <i class="fas fa-paper-plane"></i> Send Email
+                </a>
+            </div>
+            <div class="contact-card linkedin">
+                <i class="fab fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <p>Connect professionally</p>
+                <a href="https://www.linkedin.com/in/mohamed-shifan-" target="_blank">
+                    <i class="fab fa-linkedin"></i> Connect
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/SHIFAN765" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mohamed-shifan-" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://wa.me/917812842800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:shifanmohamed570@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Mohamed Shifan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
